@@ -3,7 +3,7 @@
 A Retrieval-Augmented Generation (RAG) assistant that answers questions from six FinBase policy PDFs,
 shows its sources, handles follow-up questions and says when the answer is not in the documents.
 
-**Live app:** ADD_YOUR_URL  |  **Video:** ADD_YOUR_URL  |  **API docs:** ADD_YOUR_URL/docs
+**Live app:** https://finbase-support-yszg.onrender.com/  |  **Video:** ADD_YOUR_URL  |  **API docs:** ADD_YOUR_URL/docs
 
 ## Architecture
 ```mermaid
