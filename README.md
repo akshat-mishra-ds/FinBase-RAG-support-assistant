@@ -78,13 +78,16 @@ Second terminal: `cd frontend && npm install && npm run dev`, then open http://l
 ## Evaluation
 31 questions (26 answerable, 5 unanswerable) in `backend/evaluation/test_questions.json`.
 `python evaluation/evaluate.py` measures retrieval; add `--answers` for abstention, correctness,
-citation accuracy and numeric groundedness.
+citation accuracy, and numeric groundedness.
 
 | Retrieval | Hit@k | MRR | P@k | R@k |
 |---|---|---|---|---|
 | BM25, k=3 | 0.92 | 0.90 | 0.63 | 0.69 |
 | BM25, k=5 | 0.96 | 0.91 | 0.43 | 0.73 |
-| Dense / hybrid | run and fill in | | | |
+| Dense, k=3 | 0.96 | 0.87 | 0.58 | 0.67 |
+| Dense, k=5 | 1.0 | 0.88 | 0.43 | 0.75 |
+| Hybrid, k=3 | 0.92 | 0.88 | 0.64 | 0.69 |
+| Hybrid, k=5 | 1.0 | 0.90 | 0.43 | 0.75 |
 
 A chunk counts as relevant if it comes from the expected PDF and contains all expected facts.
 
